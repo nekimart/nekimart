@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Neki Mart | আপনার পছন্দের সবকিছু, এক জায়গায়</title>
+<meta name="description" content="Neki Mart — পোশাক, ইলেকট্রনিক্স, হোম ও লাইফস্টাইল পণ্যের বিশ্বস্ত অনলাইন বাজার। ক্যাশ অন ডেলিভারি, সারাদেশে ডেলিভারি।">
+<meta name="apple-mobile-web-app-title" content="Neki Mart">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet">
+<link rel="icon" href="images/icon-192.png" type="image/png">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0F6E5D">
+<link rel="apple-touch-icon" href="images/icon-192.png">
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KVB19D74M2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-KVB19D74M2');
+</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= OFFER BANNER (admin customizable) ================= -->
+<div class="offer-banner hidden" id="offerBanner"></div>
+
+<div id="toastHost"></div>
+
+<!-- ================= TRUST BAR ================= -->
+<div class="trust-bar">
+  <div class="container trust-bar-inner">
+    <span id="trustBar1">✅ ১০০% ক্যাশ অন ডেলিভারি</span>
+    <span id="trustBar2">🚚 সারাদেশে ডেলিভারি</span>
+    <span id="trustBar3">↩️ সহজ এক্সচেঞ্জ</span>
+  </div>
+</div>
+
+<!-- ================= HEADER ================= -->
+<header class="site-header">
+  <div class="header-inner container">
+    <a href="#top" class="brand">
+      <span class="brand-motif" aria-hidden="true">
+        <img src="images/logo.png" alt="Neki Mart logo" class="logo-img" id="headerLogo">
+      </span>
+      <span class="brand-text">
+        <span class="brand-name" id="brandNameHeader">Neki<span class="brand-accent">Mart</span></span>
+        <span class="brand-sub" id="brandTagline">আপনার পছন্দের সবকিছু, এক জায়গায়</span>
+      </span>
+    </a>
+
+    <div class="search-wrap">
+      <input type="text" id="searchInput" placeholder="প্রোডাক্ট খুঁজুন...">
+      <span class="search-icon">🔍</span>
+      <button type="button" class="search-clear hidden" id="searchClearBtn" aria-label="সার্চ মুছুন">×</button>
+    </div>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="#products" id="navProducts">সব প্রোডাক্ট</a>
+      <a href="#categories" id="navCategories">ক্যাটাগরি</a>
+      <a href="#about" id="navAbout">আমাদের কথা</a>
+      <a href="#contact" id="navContact">যোগাযোগ</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="icon-btn" id="cartBtn" aria-label="কার্ট দেখুন">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="9" cy="21" r="1.3"/><circle cx="18" cy="21" r="1.3"/><path d="M2 3h2l2.6 12.4a2 2 0 0 0 2 1.6h8.6a2 2 0 0 0 2-1.6L22 7H6"/></svg>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="icon-btn menu-toggle" id="menuToggle" aria-label="মেনু খুলুন">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="top" style="background-image:url('images/hero-banner.jpg');">
+  <div class="hero-overlay" aria-hidden="true"></div>
+  <div class="container hero-inner">
+    <p class="eyebrow" id="heroEyebrow">বাংলাদেশের ঘরে ঘরে বিশ্বস্ত কেনাকাটা</p>
+    <h1 id="heroTitle">যা লাগবে, <span>সবই</span> পাবেন Neki Mart-এ</h1>
+    <p class="hero-desc" id="heroDesc">পোশাক থেকে শুরু করে ইলেকট্রনিক্স, হোম ও লাইফস্টাইল পণ্য — যাচাই করা মান, সঠিক দাম, আর ক্যাশ অন ডেলিভারির নিশ্চয়তা নিয়ে আপনার পাশে।</p>
+    <div class="hero-cta">
+      <a href="#products" class="btn btn-primary">কেনাকাটা শুরু করুন</a>
+      <a href="#contact" class="btn btn-ghost">যোগাযোগ করুন</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CATEGORY STRIP ================= -->
+<section class="categories" id="categories">
+  <div class="container">
+    <div class="cat-pills" id="catPills"></div>
+  </div>
+</section>
+
+<!-- ================= PRODUCTS ================= -->
+<section class="products-section" id="products">
+  <div class="container">
+    <div class="section-head">
+      <h2 id="productsTitle">জনপ্রিয় প্রোডাক্ট</h2>
+      <p id="productsDesc">প্রতিটি পণ্যের ছবিতে ক্লিক করে বিস্তারিত দেখুন</p>
+    </div>
+    <div class="product-grid" id="productGrid">
+      <div class="product-card skeleton-card"><div class="product-thumb"></div><div class="product-body"><span class="sk-line sk-w60"></span><span class="sk-line sk-w80"></span><span class="sk-line sk-w40"></span></div></div>
+      <div class="product-card skeleton-card"><div class="product-thumb"></div><div class="product-body"><span class="sk-line sk-w60"></span><span class="sk-line sk-w80"></span><span class="sk-line sk-w40"></span></div></div>
+      <div class="product-card skeleton-card"><div class="product-thumb"></div><div class="product-body"><span class="sk-line sk-w60"></span><span class="sk-line sk-w80"></span><span class="sk-line sk-w40"></span></div></div>
+      <div class="product-card skeleton-card"><div class="product-thumb"></div><div class="product-body"><span class="sk-line sk-w60"></span><span class="sk-line sk-w80"></span><span class="sk-line sk-w40"></span></div></div>
+    </div>
+    <p class="empty-state hidden" id="emptyState">এই মুহূর্তে কোনো প্রোডাক্ট পাওয়া যায়নি। অন্য ক্যাটাগরি ট্রাই করুন।</p>
+  </div>
+</section>
+
+<!-- ================= ABOUT / TRUST ================= -->
+<section class="about" id="about">
+  <div class="container about-inner">
+    <h2 id="aboutTitle">Neki Mart কেন বেছে নেবেন?</h2>
+    <div class="about-grid">
+      <div class="about-card">
+        <span class="about-icon">🔍</span>
+        <h3 id="about1Title">যাচাই করা প্রোডাক্ট</h3>
+        <p id="about1Desc">ছবি ও বিবরণে যা দেখবেন, বাস্তবে ঠিক তেমনই পাবেন।</p>
+      </div>
+      <div class="about-card">
+        <span class="about-icon">💵</span>
+        <h3 id="about2Title">ক্যাশ অন ডেলিভারি</h3>
+        <p id="about2Desc">পণ্য হাতে পেয়ে দাম পরিশোধ করুন — কোনো অগ্রিম পেমেন্টের ঝামেলা নেই।</p>
+      </div>
+      <div class="about-card">
+        <span class="about-icon">🚚</span>
+        <h3 id="about3Title">সারাদেশে ডেলিভারি</h3>
+        <p id="about3Desc">কুরিয়ারের মাধ্যমে দেশের যেকোনো প্রান্তে পণ্য পৌঁছে যায়।</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT / FOOTER ================= -->
+<footer class="site-footer" id="contact">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <span class="brand-name" id="brandNameFooter">Neki<span class="brand-accent">Mart</span></span>
+      <p id="footerTagline">আপনার পছন্দের সবকিছু, এক জায়গায়</p>
+    </div>
+    <div class="footer-contact">
+      <h4 id="footerContactTitle">যোগাযোগ</h4>
+      <p>📍 <span id="footerAddress">বাকেরগঞ্জ সদর, বাকেরগঞ্জ, বরিশাল - ৮২৮০</span></p>
+      <p>📞 <a href="tel:+8801719206608" id="footerPhone">+880 1719-206608</a></p>
+      <p>✉️ <a href="mailto:nekimart24@gmail.com" id="footerEmail">nekimart24@gmail.com</a></p>
+      <p>💬 <a href="https://wa.me/8801719206608" target="_blank" rel="noopener" id="footerWhatsapp">হোয়াটসঅ্যাপে মেসেজ করুন</a></p>
+      <p>📘 <a href="https://www.facebook.com/nekimart01719206608" id="fbLink" target="_blank" rel="noopener">Facebook পেজ ভিজিট করুন</a></p>
+    </div>
+    <div class="footer-hours">
+      <h4 id="footerHoursTitle">অর্ডার গ্রহণ</h4>
+      <p id="footerHoursText">সপ্তাহের ৭ দিন — সবসময় খোলা (Always Open)</p>
+      <p id="footerHotline">হটলাইন: 01719-206608</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; <span id="year"></span> <span id="copyrightText">Neki Mart। সর্বস্বত্ব সংরক্ষিত।</span></p>
+  </div>
+</footer>
+
+<!-- ================= PRODUCT MODAL ================= -->
+<div class="modal-overlay" id="productModal">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" aria-label="বন্ধ করুন">&times;</button>
+    <div class="modal-content" id="modalContent"></div>
+  </div>
+</div>
+
+<!-- ================= ORDER CONFIRM MODAL ================= -->
+<div class="modal-overlay" id="orderConfirmModal">
+  <div class="order-confirm-box">
+    <button class="modal-close" id="orderConfirmClose" aria-label="বন্ধ করুন">&times;</button>
+    <div class="order-confirm-icon">✅</div>
+    <h3 id="orderConfirmTitle">অর্ডার সম্পন্ন হয়েছে!</h3>
+    <p id="orderConfirmDesc">WhatsApp চ্যাট নতুন ট্যাবে খোলা হয়েছে — সেখানে মেসেজটা পাঠিয়ে দিন, তাহলেই দোকানদারের কাছে অর্ডার পৌঁছে যাবে।</p>
+    <label for="orderIdField">অর্ডার আইডি</label>
+    <div class="order-id-row">
+      <input type="text" id="orderIdField" readonly>
+      <button type="button" id="copyOrderIdBtn" class="btn btn-ghost">কপি করুন</button>
+    </div>
+    <button type="button" id="reopenWaBtn" class="btn btn-primary" style="width:100%; margin-top:14px;">WhatsApp আবার খুলুন</button>
+    <button type="button" id="shareWithImagesBtn" class="btn btn-ghost hidden" style="width:100%; margin-top:10px;">📸 ছবিসহ শেয়ার করুন (ঐচ্ছিক)</button>
+  </div>
+</div>
+
+<!-- ================= CART DRAWER ================= -->
+<div class="cart-overlay" id="cartOverlay"></div>
+<aside class="cart-drawer" id="cartDrawer">
+  <div class="cart-drawer-head">
+    <h3 id="cartTitle">আপনার কার্ট</h3>
+    <button class="modal-close" id="cartClose" aria-label="বন্ধ করুন">&times;</button>
+  </div>
+  <div class="cart-items" id="cartItems"></div>
+  <div class="cart-footer">
+    <div class="cart-subtotal">
+      <span>সাবটোটাল</span>
+      <span id="cartSubtotal">৳ ০</span>
+    </div>
+    <input type="text" id="leadName" placeholder="আপনার নাম *" class="lead-input" required>
+    <input type="tel" id="leadPhone" placeholder="ফোন নম্বর *" class="lead-input" inputmode="numeric" maxlength="14" required>
+    <div class="lead-location-row">
+      <select id="leadDistrict" class="lead-input" required>
+        <option value="">জেলা নির্বাচন করুন *</option>
+      </select>
+      <select id="leadUpazila" class="lead-input" required disabled>
+        <option value="">উপজেলা নির্বাচন করুন *</option>
+      </select>
+    </div>
+    <input type="text" id="leadAddress" placeholder="বাসা/রোড/গ্রাম *" class="lead-input" required>
+    <p class="checkout-error hidden" id="checkoutError"></p>
+    <button class="btn btn-primary btn-block" id="checkoutBtn">হোয়াটসঅ্যাপে অর্ডার করুন</button>
+    <p class="cart-note" id="cartNote">অর্ডার করার পর একটা অর্ডার আইডি পাবেন — সেটা দিয়ে বা আপনার ফোন নম্বর দিয়ে "প্রোফাইল" থেকে অর্ডার ট্র্যাক করতে পারবেন।</p>
+  </div>
+</aside>
+
+<!-- ================= WHATSAPP FLOAT ================= -->
+<a href="#" id="waFloat" class="wa-float" target="_blank" rel="noopener" aria-label="হোয়াটসঅ্যাপে মেসেজ করুন">💬</a>
+
+<!-- ================= PROFILE / TRACK ORDER DRAWER ================= -->
+<aside class="cart-drawer profile-drawer" id="profileDrawer">
+  <div class="cart-drawer-head">
+    <h3>প্রোফাইল ও অর্ডার ট্র্যাকিং</h3>
+    <button class="modal-close" id="profileClose" aria-label="বন্ধ করুন">&times;</button>
+  </div>
+  <div class="profile-body" id="profileBody"></div>
+</aside>
+
+<!-- ================= BOTTOM NAV (mobile) ================= -->
+<nav class="bottom-nav">
+  <button class="bn-item active" data-bn="home">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/></svg>
+    <span id="bnHome">হোম</span>
+  </button>
+  <button class="bn-item" data-bn="categories">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+    <span id="bnCategories">বিভাগ</span>
+  </button>
+  <button class="bn-item" data-bn="search">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+    <span id="bnSearch">সার্চ</span>
+  </button>
+  <button class="bn-item" data-bn="cart">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="9" cy="21" r="1.3"/><circle cx="18" cy="21" r="1.3"/><path d="M2 3h2l2.6 12.4a2 2 0 0 0 2 1.6h8.6a2 2 0 0 0 2-1.6L22 7H6"/></svg>
+    <span id="bnCart">কার্ট</span>
+    <span class="bn-badge hidden" id="bnCartCount">0</span>
+  </button>
+  <button class="bn-item" data-bn="profile">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 5-6 8-6s6.5 2 8 6"/></svg>
+    <span id="bnProfile">প্রোফাইল</span>
+  </button>
+</nav>
+
+<script src="https://www.gstatic.com/firebasejs/10.13.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.13.0/firebase-firestore-compat.js"></script>
+<script src="firebase-config.js"></script>
+<script src="products.js"></script>
+<script src="bd-locations.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
